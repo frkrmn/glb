@@ -3,38 +3,38 @@
     {
       "key": "us",
       "label": "US Market",
-      "score": 31,
+      "score": 33,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 42,
+          "score": 30,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 36,
+          "score": 25,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 58,
+          "score": 61,
           "classification": "Greed"
         }
       },
       "yearlyHigh": {
-        "date": "Jan 16, 2026",
-        "classification": "Greed",
-        "score": 74
+        "date": "Jun 2, 2026",
+        "classification": "Extreme Greed",
+        "score": 79
       },
       "yearlyLow": {
-        "date": "Mar 23, 2026",
-        "classification": "Fear",
-        "score": 28
+        "date": "Nov 20, 2026",
+        "classification": "Extreme Fear",
+        "score": 12
       },
       "history": []
     },
     {
       "key": "eu",
       "label": "EU Market",
-      "score": 35,
+      "score": 37,
       "classification": "Fear",
       "historical": {
         "yesterday": {
@@ -42,12 +42,12 @@
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 35,
+          "score": 31,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 48,
-          "classification": "Neutral"
+          "score": 42,
+          "classification": "Fear"
         }
       },
       "yearlyHigh": {
@@ -65,15 +65,15 @@
     {
       "key": "uk",
       "label": "UK Market",
-      "score": 41,
-      "classification": "Fear",
+      "score": 46,
+      "classification": "Neutral",
       "historical": {
         "yesterday": {
-          "score": 42,
+          "score": 41,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 36,
+          "score": 37,
           "classification": "Fear"
         },
         "lastMonth": {
@@ -96,19 +96,19 @@
     {
       "key": "japan",
       "label": "Japan",
-      "score": 21,
+      "score": 24,
       "classification": "Extreme Fear",
       "historical": {
         "yesterday": {
-          "score": 17,
+          "score": 21,
           "classification": "Extreme Fear"
         },
         "lastWeek": {
-          "score": 16,
+          "score": 19,
           "classification": "Extreme Fear"
         },
         "lastMonth": {
-          "score": 36,
+          "score": 40,
           "classification": "Fear"
         }
       },
@@ -127,19 +127,19 @@
     {
       "key": "china",
       "label": "China",
-      "score": 36,
+      "score": 35,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 31,
+          "score": 36,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 27,
+          "score": 31,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 31,
+          "score": 27,
           "classification": "Fear"
         }
       },
@@ -158,15 +158,15 @@
     {
       "key": "australia",
       "label": "Australia",
-      "score": 42,
+      "score": 44,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 38,
+          "score": 42,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 33,
+          "score": 36,
           "classification": "Fear"
         },
         "lastMonth": {
@@ -189,20 +189,20 @@
     {
       "key": "canada",
       "label": "Canada",
-      "score": 33,
+      "score": 34,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 32,
+          "score": 33,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 25,
-          "classification": "Fear"
+          "score": 24,
+          "classification": "Extreme Fear"
         },
         "lastMonth": {
-          "score": 57,
-          "classification": "Greed"
+          "score": 45,
+          "classification": "Neutral"
         }
       },
       "yearlyHigh": {
@@ -224,16 +224,16 @@
       "classification": "Extreme Fear",
       "historical": {
         "yesterday": {
-          "score": 21,
+          "score": 19,
           "classification": "Extreme Fear"
         },
         "lastWeek": {
-          "score": 17,
+          "score": 13,
           "classification": "Extreme Fear"
         },
         "lastMonth": {
-          "score": 47,
-          "classification": "Neutral"
+          "score": 35,
+          "classification": "Fear"
         }
       },
       "yearlyHigh": {
@@ -255,15 +255,15 @@
       "classification": "Extreme Fear",
       "historical": {
         "yesterday": {
-          "score": 20,
+          "score": 18,
           "classification": "Extreme Fear"
         },
         "lastWeek": {
-          "score": 17,
+          "score": 18,
           "classification": "Extreme Fear"
         },
         "lastMonth": {
-          "score": 23,
+          "score": 24,
           "classification": "Extreme Fear"
         }
       },
@@ -282,19 +282,19 @@
     {
       "key": "southkorea",
       "label": "South Korea",
-      "score": 22,
-      "classification": "Extreme Fear",
+      "score": 27,
+      "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 19,
+          "score": 22,
           "classification": "Extreme Fear"
         },
         "lastWeek": {
-          "score": 18,
+          "score": 22,
           "classification": "Extreme Fear"
         },
         "lastMonth": {
-          "score": 22,
+          "score": 20,
           "classification": "Extreme Fear"
         }
       },
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-01T05:46:28.549Z"
+  "lastUpdated": "2026-12-02T05:46:22.173Z"
 }
