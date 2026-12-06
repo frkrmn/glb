@@ -220,8 +220,8 @@
     {
       "key": "gold",
       "label": "Gold",
-      "score": 25,
-      "classification": "Fear",
+      "score": 23,
+      "classification": "Extreme Fear",
       "historical": {
         "yesterday": {
           "score": 23,
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-05T05:46:22.898Z"
+  "lastUpdated": "2026-12-06T05:46:22.793Z"
 }
