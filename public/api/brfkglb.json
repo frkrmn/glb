@@ -7,27 +7,27 @@
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 32,
+          "score": 39,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 27,
+          "score": 32,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 47,
+          "score": 48,
           "classification": "Neutral"
         }
       },
       "yearlyHigh": {
-        "date": "Jun 2, 2026",
+        "date": "Jan 19, 2026",
         "classification": "Extreme Greed",
-        "score": 79
+        "score": 78
       },
       "yearlyLow": {
         "date": "Nov 20, 2026",
         "classification": "Extreme Fear",
-        "score": 12
+        "score": 18
       },
       "history": []
     },
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-06T05:46:22.793Z"
+  "lastUpdated": "2026-12-07T05:46:40.736Z"
 }
