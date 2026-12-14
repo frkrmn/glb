@@ -251,15 +251,15 @@
     {
       "key": "silver",
       "label": "Silver",
-      "score": 25,
+      "score": 31,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 17,
-          "classification": "Extreme Fear"
+          "score": 25,
+          "classification": "Fear"
         },
         "lastWeek": {
-          "score": 28,
+          "score": 25,
           "classification": "Fear"
         },
         "lastMonth": {
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-13T05:45:53.806Z"
+  "lastUpdated": "2026-12-14T05:45:54.141Z"
 }
