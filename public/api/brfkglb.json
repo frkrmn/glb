@@ -42,23 +42,23 @@
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 33,
+          "score": 35,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 39,
+          "score": 28,
           "classification": "Fear"
         }
       },
       "yearlyHigh": {
-        "date": "Jan 6, 2026",
+        "date": "Jan 12, 2026",
         "classification": "Extreme Greed",
-        "score": 79
+        "score": 78
       },
       "yearlyLow": {
-        "date": "Mar 20, 2026",
+        "date": "Jul 17, 2026",
         "classification": "Extreme Fear",
-        "score": 20
+        "score": 16
       },
       "history": []
     },
@@ -255,15 +255,15 @@
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 36,
+          "score": 33,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 29,
+          "score": 30,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 21,
+          "score": 17,
           "classification": "Extreme Fear"
         }
       },
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-20T05:45:55.817Z"
+  "lastUpdated": "2026-12-21T05:45:56.116Z"
 }
