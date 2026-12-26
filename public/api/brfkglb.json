@@ -96,19 +96,19 @@
     {
       "key": "japan",
       "label": "Japan",
-      "score": 51,
+      "score": 48,
       "classification": "Neutral",
       "historical": {
         "yesterday": {
-          "score": 49,
+          "score": 51,
           "classification": "Neutral"
         },
         "lastWeek": {
-          "score": 34,
+          "score": 36,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 19,
+          "score": 15,
           "classification": "Extreme Fear"
         }
       },
@@ -127,20 +127,20 @@
     {
       "key": "china",
       "label": "China",
-      "score": 38,
-      "classification": "Fear",
+      "score": 46,
+      "classification": "Neutral",
       "historical": {
         "yesterday": {
-          "score": 37,
+          "score": 38,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 36,
+          "score": 39,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 31,
-          "classification": "Fear"
+          "score": 23,
+          "classification": "Extreme Fear"
         }
       },
       "yearlyHigh": {
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-25T05:45:49.723Z"
+  "lastUpdated": "2026-12-26T05:45:47.297Z"
 }
