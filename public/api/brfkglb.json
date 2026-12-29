@@ -3,20 +3,20 @@
     {
       "key": "us",
       "label": "US Market",
-      "score": 43,
+      "score": 42,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 41,
+          "score": 43,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 30,
+          "score": 36,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 25,
-          "classification": "Fear"
+          "score": 23,
+          "classification": "Extreme Fear"
         }
       },
       "yearlyHigh": {
@@ -34,19 +34,19 @@
     {
       "key": "eu",
       "label": "EU Market",
-      "score": 54,
-      "classification": "Neutral",
+      "score": 58,
+      "classification": "Greed",
       "historical": {
         "yesterday": {
-          "score": 48,
+          "score": 54,
           "classification": "Neutral"
         },
         "lastWeek": {
-          "score": 31,
+          "score": 36,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 35,
+          "score": 31,
           "classification": "Fear"
         }
       },
@@ -96,19 +96,19 @@
     {
       "key": "japan",
       "label": "Japan",
-      "score": 48,
+      "score": 46,
       "classification": "Neutral",
       "historical": {
         "yesterday": {
-          "score": 51,
+          "score": 48,
           "classification": "Neutral"
         },
         "lastWeek": {
-          "score": 36,
-          "classification": "Fear"
+          "score": 51,
+          "classification": "Neutral"
         },
         "lastMonth": {
-          "score": 15,
+          "score": 16,
           "classification": "Extreme Fear"
         }
       },
@@ -127,12 +127,12 @@
     {
       "key": "china",
       "label": "China",
-      "score": 46,
+      "score": 49,
       "classification": "Neutral",
       "historical": {
         "yesterday": {
-          "score": 38,
-          "classification": "Fear"
+          "score": 46,
+          "classification": "Neutral"
         },
         "lastWeek": {
           "score": 39,
@@ -220,26 +220,26 @@
     {
       "key": "gold",
       "label": "Gold",
-      "score": 38,
+      "score": 39,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 36,
+          "score": 38,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 29,
+          "score": 28,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 16,
+          "score": 13,
           "classification": "Extreme Fear"
         }
       },
       "yearlyHigh": {
-        "date": "Dec 26, 2025",
+        "date": "Jan 29, 2026",
         "classification": "Extreme Greed",
-        "score": 87
+        "score": 79
       },
       "yearlyLow": {
         "date": "Nov 25, 2026",
@@ -251,15 +251,15 @@
     {
       "key": "silver",
       "label": "Silver",
-      "score": 31,
+      "score": 27,
       "classification": "Fear",
       "historical": {
         "yesterday": {
-          "score": 32,
+          "score": 29,
           "classification": "Fear"
         },
         "lastWeek": {
-          "score": 34,
+          "score": 29,
           "classification": "Fear"
         },
         "lastMonth": {
@@ -282,19 +282,19 @@
     {
       "key": "southkorea",
       "label": "South Korea",
-      "score": 50,
-      "classification": "Neutral",
+      "score": 44,
+      "classification": "Fear",
       "historical": {
         "yesterday": {
           "score": 50,
           "classification": "Neutral"
         },
         "lastWeek": {
-          "score": 34,
+          "score": 40,
           "classification": "Fear"
         },
         "lastMonth": {
-          "score": 22,
+          "score": 18,
           "classification": "Extreme Fear"
         }
       },
@@ -311,5 +311,5 @@
       "history": []
     }
   ],
-  "lastUpdated": "2026-12-28T05:45:59.349Z"
+  "lastUpdated": "2026-12-29T05:46:31.465Z"
 }
